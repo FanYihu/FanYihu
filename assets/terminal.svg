@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 356" width="1200" height="356" role="img" aria-labelledby="name">
+<title id="name">FanYihu · Backend Engineering · AI Agents</title>
+<defs>
+ <linearGradient id="light" x2="1" y2="1"><stop stop-color="#eff7ff"/><stop offset="1" stop-color="#d5faf2"/></linearGradient>
+ <linearGradient id="chip" x2=".9" y2="1"><stop stop-color="#06b6d4"/><stop offset="1" stop-color="#087f86"/></linearGradient>
+ <pattern id="mesh" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#0c8fa6" stroke-opacity=".14"/><circle r="1.5" fill="#0c8fa6" opacity=".23"/></pattern>
+ <filter id="shadow" x="-30%" y="-40%" width="160%" height="190%"><feDropShadow dy="10" stdDeviation="11" flood-color="#064d68" flood-opacity=".13"/></filter>
+ <clipPath id="mask"><rect width="1200" height="356" rx="24"/></clipPath>
+</defs>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#102c43}
+.mono{font-family:Consolas,Menlo,monospace;font-size:21px}
+.label{font:700 16px Consolas,Menlo,monospace;letter-spacing:1px;fill:#00696c}
+.ink{fill:#047c85}.paper{fill:white;stroke:#c4dfe7;stroke-width:1.5}.muted{fill:#395773}
+.trace{animation:flow 12s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-168}}
+@media(prefers-reduced-motion:reduce){.trace{animation:none}}
+@media(prefers-color-scheme:dark){#base{fill:#0c1c2f}.paper{fill:#122a40;stroke:#26506a}text{fill:#effaff}.ink,.label{fill:#5eead4}.muted{fill:#bdd4e6}#bar{fill:#16364f}}
+</style>
+<g clip-path="url(#mask)">
+ <rect id="base" width="1200" height="356" fill="url(#light)"/>
+ <rect width="1200" height="356" fill="url(#mesh)"/>
+ <g filter="url(#shadow)"><rect x="43" y="39" width="660" height="278" rx="19" class="paper"/></g>
+ <path id="bar" fill="#f5fafc" d="M44 86V58Q44 40 62 40H684Q702 40 702 58V86Z"/>
+ <path d="M44 86H702" stroke="#86bfc7" opacity=".4"/>
+ <circle cx="74" cy="63" r="6.5" fill="#fb7285"/><circle cx="96" cy="63" r="6.5" fill="#f8bb42"/><circle cx="118" cy="63" r="6.5" fill="#32c496"/>
+ <text x="373" y="69" text-anchor="middle" class="label">~/fanyihu</text>
+ <text x="79" y="135" class="mono ink">$ whoami</text>
+ <text x="77" y="205" font-size="68" font-weight="700" letter-spacing="-2">FanYihu</text>
+ <text x="80" y="249" class="muted" font-size="30">Backend Engineering · AI Agents</text>
+ <text x="80" y="290" class="mono ink">❯  java  /  python  /  langgraph</text>
+ <g transform="translate(944 175)">
+ <circle r="141" stroke="#1293ab" stroke-opacity=".22" stroke-dasharray="3 7" fill="none"/>
+ <circle r="97" stroke="#0891b2" stroke-opacity=".25" fill="none"/>
+ <g fill="none" stroke-width="2">
+ <path d="M-137-62H-98Q-86-62-86-50V-12Q-86 0-74 0H74Q86 0 86 12V55Q86 67 98 67H144M0-95V95M-141 70H-98Q-86 70-86 58V12Q-86 0-74 0M74 0Q86 0 86-12V-49Q86-61 98-61H145" stroke="#159eae" opacity=".45"/>
+ <path class="trace" d="M-137-62H-98Q-86-62-86-50V-12Q-86 0-74 0H74Q86 0 86 12V55Q86 67 98 67H144M0-95V95" stroke="#0dabb3" stroke-dasharray="9 12" stroke-width="3.5"/>
+ </g>
+ <g filter="url(#shadow)">
+ <rect x="-61" y="-61" width="122" height="122" rx="32" fill="url(#chip)"/>
+ <path d="M-21-16L-39 0-21 16M21-16L39 0 21 16M9-29L-9 29" stroke="#fff" stroke-linejoin="round" stroke-linecap="round" stroke-width="7" fill="none"/>
+ </g>
+ <g class="paper"><rect x="-56" y="-132" width="112" height="38" rx="19"/><rect x="-59" y="95" width="118" height="38" rx="19"/>
+ <rect x="-193" y="-81" width="104" height="38" rx="12"/><rect x="98" y="48" width="112" height="38" rx="12"/></g>
+ <g text-anchor="middle"><text class="label" y="-107">AGENT</text><text class="label" y="120">MEMORY</text><text class="label" x="-141" y="-56">TOOLS</text><text class="label" x="154" y="73">TRACE</text></g>
+ <g fill="#0ab5b3" stroke="#adf4ed" stroke-width="5"><circle cx="145" cy="-61" r="8"/><circle cx="-141" cy="70" r="8"/></g>
+ </g>
+</g></svg>
