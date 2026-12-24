@@ -4,23 +4,18 @@
 <a href="https://github.com/FanYihu?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/FanYihu?style=flat-square&color=0891b2"></a>
 <a href="https://github.com/FanYihu?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/GitHub-FanYihu-0f766e?style=flat-square&logo=github"></a>
 <a href="mailto:huyifanchiji@163.com"><img alt="Email" src="https://img.shields.io/badge/Email-huyifanchiji%40163.com-0891b2?style=flat-square&logo=gmail&logoColor=white"></a>
-<br><br>
-<code>AI Agents</code> · <code>Backend Engineering</code> · <code>RAG</code>
-<br><br>
-<a href="#zh">中文</a> · <a href="#en">English</a>
 </div>
 
 <a id="zh"></a>
 
-## 👋 你好，世界 · Hello, World
+## 👋 Hello, World
 
-我是 **FanYihu**，在上海读计算机技术硕士，平时用 **Java** 和 **Python** 做后端和 AI 应用开发。
+我是 **FanYihu**，在上海读计算机技术硕士
 
-我喜欢把实际遇到的麻烦写成工具。改论文格式太费时间，就让 Agent 先读模板再排版。想搞清楚编程助手怎么工作，就从一个工具调用循环开始写 MiCode。
 
 ### 🔭 我在研究
 
-`Agent 记忆与恢复` · `检索与重排` · `工具调用评测` · `分布式任务调度`
+`全栈开发与产品设计` · `Agent 记忆与恢复` · `检索与重排` · `工具调用评测` · `分布式任务调度`
 
 ### 🛠️ 我在构建
 
@@ -61,7 +56,7 @@
 参与智能返修、故障问答和过程分析平台开发，负责历史案例检索、问答评测和统计告警等功能。
 
 **小米科技 · AI 应用开发**  
-开发年降合同 Agent，使用 LangGraph 编排多轮对话，对接后端调价服务和飞书多维表格。
+开发年降合同 Agent，对接后端调价服务和飞书多维表格。
 
 **CodeNavLTD · 全栈开发**  
 参与 Interchange 的产品设计、Web 前端和后端开发，实现会议转写中的问题识别与实时问答。
@@ -94,7 +89,7 @@ I started MiCode to understand how coding assistants work, one tool call at a ti
 <img width="460" src="https://skillicons.dev/icons?i=java,python,ts,vue,spring,fastapi,docker,redis,mysql,kafka,git,linux&perline=6" alt="Java, Python, TypeScript, Vue, Spring, FastAPI, Docker, Redis, MySQL, Kafka, Git, Linux">
 </p>
 
-## 📊 GitHub Activity
+## 📊 GitHub Activity 实习去了～好久没上传
 
 <div align="center">
 <img width="96%" alt="Public contribution activity" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=FanYihu&theme=vue">
