@@ -1,6 +1,6 @@
 <img src="./assets/ridge.svg" width="100%" alt="FanYihu · 后端开发与 AI Agent">
 
-[English](https://github.com/FanYihu/FanYihu/blob/main/README.en.md) · [全部仓库](https://github.com/FanYihu?tab=repositories) · [开源贡献](https://github.com/pulls?q=is%3Apr+author%3AFanYihu+is%3Amerged+is%3Apublic)
+[English](https://github.com/FanYihu/FanYihu/blob/main/README.en.md) · [全部仓库](https://github.com/FanYihu?tab=repositories) · [开源贡献](https://github.com/search?q=author%3AFanYihu+is%3Amerged+is%3Apublic&type=pullrequests)
 
 你好，我是 **FanYihu**。我用 Java 和 Python 做后端开发，最近在从零写一个编程 Agent。我最想弄清楚的是，**当 Agent 在第十步出错时，能不能从第九步接着跑？**
 
