@@ -1,6 +1,6 @@
 <img src="./assets/ridge.svg" width="100%" alt="FanYihu · Backend and AI Agents">
 
-[中文](https://github.com/FanYihu) · [Repositories](https://github.com/FanYihu?tab=repositories) · [Merged pull requests](https://github.com/pulls?q=is%3Apr+author%3AFanYihu+is%3Amerged+is%3Apublic)
+[中文](https://github.com/FanYihu) · [Repositories](https://github.com/FanYihu?tab=repositories) · [Merged pull requests](https://github.com/search?q=author%3AFanYihu+is%3Amerged+is%3Apublic&type=pullrequests)
 
 Hi, I’m **FanYihu**. I build backend services in Java and Python. I’m writing a coding agent from scratch to explore a question: **If it fails at step ten, can it pick up where step nine left off?**
 
